@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+      rel="stylesheet"
+    />
+    <title>perpspice</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-black text-mist font-sans antialiased">
+    <!-- navbar -->
+    <header
+      class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-sm border-b border-border"
+    >
+      <div
+        class="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between"
+      >
+        <span class="font-diplay text-5xl font-extrabold italic tracking-tight"
+          >PerpSpice</span
+        >
+        <nav class="hidden md:flex items-center gap-8 text-sm text-subtle">
+          <a href="index.html" id="index.html" class="hover:text-emerald-600 transition-colors"
+            >Home</a
+          >
+          <a href="menu.html" id="menu.html" class="hover:text-emerald-600 transition-colors"
+            >Our Menu</a
+          >
+          <a href="about.html" id="about.html" class="hover:text-emerald-600 transition-colors"
+            >About Us</a
+          >
+          <a href="contact.html" id="contact.html" class="hover:text-emerald-600 transition-colors"
+            >Contact</a
+          >
+        </nav>
+<!-- nav button -->
+        <div class="flex items-center gap-3">
+          <a
+            href="contact.html"
+            class="text-sm bg-black text-amber-500 px-4 py-1.5 rounded-full hover:bg-black/80 transition-colors"
+            >Book a Table</a
+          >
+        </div>
+      </div>
+    </header>
+<!-- hero section -->
+    <section
+      class="pt-30 pb-20 bg-[url('./img/restaurant.jpg')] max-w-15xl h-200 mx-auto text-center"
+    >
+      <div>
+        <h1
+          class="fade-in-2 font-display text-5xl md:text-7xl leading-[1.05] tracking-tighter text-white mb-6"
+        >
+          A Symphony of Afro-Fusion Flavours <br />
+          <em>Where Crimson Spice Meets Culinary Art.</em>
+        </h1>
+        <p
+          class="fade-in-3 text-lg text-amber-100 max-w-xl mx-auto mb-10 leading-relaxed"
+        >
+          Indulge in a premium dining experience tailored for refined palates.
+          Every dish at Perpspice tells an unforgettable story of heritage and
+          innovation.
+        </p>
+      </div>
+
+      <div class="fade-in-3 flex flex-col sm:flex-row gap-3 justify-center">
+        <a
+          href="about.html"
+          class="border border-border text-sm px-6 py-3 rounded-full hover:border-amber-500 hover:bg-white"
+          >Discover Our Story</a
+        >
+        <a
+          href="menu.html"
+          class="bg-black text-white text-sm px-6 py-3 rounded-full hover:bg-amber-500 transition-colors font-medium"
+          >View Digital Menu</a
+        >
+      </div>
+    </section>
+<!-- feature section -->
+    <section class="pt-30 pb-20 bg-black max-w-15xl  mx-auto text-center">
+      <div>
+        <h2
+          class="fade-in-3 font-display text-5xl md:text-7xl leading-[1.05] tracking-tighter text-amber-500 mb-6"
+        >
+          Why Dine at Perpspice?
+        </h2>
+        <p
+          class="fade-in-3 text-lg text-amber-100 max-w-xl mx-auto mb-10 leading-relaxed"
+        >
+          Crafting Unrivalled Gastronomic Excellence
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          class="bg-white p-8 rounded-2xl shadow-sm border-stone-100 hover:shadow-md transition-shadow"
+        >
+          <div
+            class="w-10 h-12 bg-amber-100 rounded-xl flex items-center justify-center"
+          >
+            <img
+              src="./img/chili-pepper-chili-svgrepo-com.svg"
+              alt="chili-pepper"
+            />
+          </div>
+          <h3 class="text-xl font-bold text-stone-900 mb-3">
+            Authentic Infusions
+          </h3>
+          <p>
+            We strictly source native local spices blended with global culinary
+            techniques to create bold profiles.
+          </p>
+        </div>
+<!-- cards -->
+        <div
+          class="bg-white p-8 rounded-2xl shadow-sm border-stone-100 hover:shadow-md transition-shadow"
+        >
+          <div
+            class="w-10 h-12 bg-amber-100 rounded-xl flex items-center justify-center"
+          >
+            <img src="./img/broccoli-svgrepo-com.svg" alt="broccoli" />
+          </div>
+          <h3 class="text-xl font-bold text-stone-900 mb-3">
+            Farm-to-fork Fresh
+          </h3>
+          <p>
+            Partnering exclusively with organic domestic farmers to ensure
+            absolute ingredient crispness and sustainability.
+          </p>
+        </div>
+
+        <div
+          class="bg-white p-8 rounded-2xl shadow-sm border-stone-100 hover:shadow-md transition-shadow"
+        >
+          <div
+            class="w-10 h-12 bg-amber-100 rounded-xl flex items-center justify-center"
+          >
+            <img
+              src="./img/pattern-architecture-svgrepo-com.svg"
+              alt="pattern-architecture"
+            />
+          </div>
+          <h3 class="text-xl font-bold text-stone-900 mb-3">
+            Upscale Ambiance
+          </h3>
+          <p>
+            A carefully curated aesthetic architectural design calculated to
+            elevate your mood and celebrations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+<!-- testemonials -->
+      <section
+      class="pt-30 pb-15 bg-stone-900 max-w-15xl  mx-auto text-center"
+    >
+      <div>
+        <h2
+          class="fade-in-2 font-display text-sm md:text-3xl leading-[1.05] tracking-tighter text-amber-400 mb-6"
+        >
+          Guest Experiences</h2>
+        <p
+          class="fade-in-3 text-4xl text-white max-w-xl mx-auto mb-10 leading-relaxed"
+        >
+          What Our Patrons Say About Us
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div 
+          class=" fade-in-2 bg-white/90 p-8 rounded-2xl border border-stone-700">
+          <p class="text-amber-500 italic leading-relaxed text-sm">
+            "The Afro-fusion lamb chops at Perpspice are pure poetry. The
+            service matches the exact standard of five-star global luxury
+            dining."
+          </p>
+          <cite class="mt-6 block not-italic font-bold text-black text-sm">
+            - Amara o., Food Critic</cite
+          >
+          </div>
+
+         <div
+          class="fade-in-2 bg-white/90 p-8 rounded-2xl border border-stone-700"
+        >
+          <p class="text-amber-500 italic leading-relaxed text-sm">
+            "An absolute architectural gem in Lagos. Their signature spicy mocktails and curated dynamic presentation blew my corporate guests away."
+          </p>
+          <cite class="mt-6 block not-italic font-bold text-black text-sm">
+            - Tunde W., Entrepreneur</cite
+          >
+          </div>
+      </div>
+    </section>
+
+<!-- call to action section -->
+    <section class=" pt-30 pb-20 bg-amber-600 py-16 px-6 text-center text-stone-950 max-w-15xl mx-auto">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight">Ready to Experience Perpspice?</h2>
+      <p class="mt-4 text-stone-900 font-medium max-w-xl mx-auto text-sm sm:text-base">Secure an exclusive private dining reservation or your corporate table with us today. Walks-ins are subject to space availability.</p>
+     <div class="mt-8">
+<a href="contact.html" class="bg-stone-950 hover:bg-stone-800 text-white font-bold px-8 py-3.5 rounded-xl transition-all shadow-xl inline-block text-mist">Make a Reservation Now</a>
+     </div>
+    </div>
+    </section>
+  </body>
+</html>
